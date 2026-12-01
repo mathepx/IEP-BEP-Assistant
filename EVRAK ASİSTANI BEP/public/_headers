@@ -1,0 +1,18 @@
+# Cloudflare Pages başlıkları (https://developers.cloudflare.com/pages/configuration/headers/)
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+# Manifest doğru türle sunulsun (Android/Chrome yükleme için)
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+
+# Service worker, sürüm ve veri dosyaları her açılışta sunucuyla doğrulanır (yeni sürüm gecikmeden ulaşır)
+/sw.js
+  Cache-Control: no-cache
+/js/surum.js
+  Cache-Control: no-cache
+/data/*
+  Cache-Control: no-cache

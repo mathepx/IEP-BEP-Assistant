@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BEP Asistanı</title>
+  <meta name="description" content="Öğretmenler için ücretsiz evrak asistanı: BEP, kaba değerlendirme, TYMM çerçeve planlarından yıllık ve ders planı, tutanaklar, rubrikler, oturma planı, sınıf nöbet listesi. Veriler yalnızca cihazınızda saklanır.">
+  <meta name="theme-color" content="#2340a8">
+  <meta property="og:title" content="BEP Asistanı – Öğretmen Evrak Asistanı">
+  <meta property="og:description" content="BEP, planlar, tutanaklar ve ölçme araçlarını dakikalar içinde hazırlayın. Ücretsiz; veriler yalnızca cihazınızda.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="icons/icon-512.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="BEP Asistanı">
+  <link rel="preload" href="fonts/ahn-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="menu" aria-label="Ana menü">
+    <a href="#/" class="marka"><img src="icons/icon.svg" alt=""><span>BEP Asistanı</span></a>
+    <a href="#/" data-nav=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Ana sayfa</span></a>
+    <a href="#/hazirla" data-nav="hazirla"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14h6"/></svg><span>Hazırla</span></a>
+    <a href="#/evraklarim" data-nav="evraklarim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Evraklarım</span></a>
+    <a href="#/ogrenciler" data-nav="ogrenciler"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 13.8c3 .2 5.5 2 5.5 5.2"/></svg><span>Öğrenciler</span></a>
+    <a href="#/ayarlar" data-nav="ayarlar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span>Ayarlar</span></a>
+  </nav>
+  <div class="sayfa">
+    <div id="guncelleme" class="guncelleme" role="status" hidden>Uygulamanın yeni sürümü yüklendi. <button class="btn sm" id="yenile">Şimdi yenile</button></div>
+    <main id="app"><p class="muted">Yükleniyor…</p></main>
+    <footer class="altbilgi">
+      <span>BEP Asistanı <span id="surum"></span></span>
+      <a href="gizlilik.html">Gizlilik politikası</a>
+      <a href="kosullar.html">Kullanım koşulları</a>
+      <span>Millî Eğitim Bakanlığı ile bağlantılı değildir. Öğretim programı içerikleri tymm.meb.gov.tr yayımlarından alınmıştır.</span>
+    </footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="js/surum.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/cikti.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/planlar.js"></script>
+  <script src="js/yillik-plan.js"></script>
+  <script src="js/ders-plani.js"></script>
+  <script src="js/okul-temelli.js"></script>
+  <script src="js/evrak-merkezi.js"></script>
+  <script src="js/evrak/tutanaklar.js"></script>
+  <script src="js/evrak/olcme.js"></script>
+  <script src="js/evrak/oturma-plani.js"></script>
+  <script src="js/evrak/nobet.js"></script>
+  <script src="js/hazirla.js"></script>
+  <script src="js/ana-sayfa.js"></script>
+</body>
+</html>
